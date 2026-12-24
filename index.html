@@ -51,6 +51,13 @@
   .card p { color:var(--muted); font-size:.95rem; }
   .card .chips { margin-top:16px; display:flex; flex-wrap:wrap; gap:6px; }
   .chip { background:#e8f6f1; color:#0b7356; font-size:.78rem; padding:4px 10px; border-radius:20px; }
+  .skills { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+  .skills .card ul { list-style:none; margin-top:10px; }
+  .skills .card li { color:var(--muted); font-size:.93rem; padding:5px 0 5px 18px; position:relative; border-bottom:1px solid var(--line); }
+  .skills .card li:last-child { border-bottom:0; }
+  .skills .card li::before { content:""; position:absolute; left:0; top:13px; width:7px; height:7px; border-radius:50%; background:var(--accent); }
+  .tools { margin-top:24px; display:flex; flex-wrap:wrap; gap:8px; }
+  .tools .chip { font-size:.85rem; padding:6px 12px; }
   .timeline .item { border-left:3px solid var(--accent); padding:0 0 28px 20px; }
   .timeline .item h3 { font-size:1.05rem; }
   .timeline .item span { color:var(--muted); font-size:.9rem; }
@@ -67,6 +74,7 @@
     <a class="logo" href="#">Popy Akter</a>
     <ul>
       <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -132,6 +140,97 @@
         <p>Find where visitors drop off, fix calls to action and track every form and call back to its source.</p>
         <div class="chips"><span class="chip">CRO audits</span><span class="chip">GA4</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">Hands-on skills from real client work across SEO, Google Ads and website builds.</p>
+    <div class="skills">
+      <div class="card">
+        <h3>Google Ads (PPC)</h3>
+        <ul>
+          <li>Account audits and 30/90 day performance analysis</li>
+          <li>CTR, CPC, conversion rate, cost per lead and impression share analysis</li>
+          <li>Negative keyword strategy with phrase and exact match</li>
+          <li>Conversion tracking setup and primary vs secondary goals</li>
+          <li>Offline conversion and qualified lead tracking</li>
+          <li>Responsive search ad copywriting within policy</li>
+          <li>Sitelink and callout asset management</li>
+          <li>Geo-targeting and budget allocation by service and location</li>
+          <li>Maximize Conversions bidding and campaign structure</li>
+          <li>Keyword research, A/B testing and monitoring routines</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Landing Pages and CRO</h3>
+        <ul>
+          <li>Landing page builds in WordPress and Elementor</li>
+          <li>HTML and CSS, responsive and mobile-first</li>
+          <li>Lead qualification form design</li>
+          <li>Form logic, such as auto-selecting a project type</li>
+          <li>Form QA and conversion testing</li>
+          <li>Click-to-call and call-to-action optimization</li>
+          <li>Keeping Google Tag Manager events working through rebuilds</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Technical SEO</h3>
+        <ul>
+          <li>Crawling, indexing and Core Web Vitals audits</li>
+          <li>Robots directives and Yoast SEO settings</li>
+          <li>Keeping paid pages out of organic competition</li>
+          <li>Schema markup (LocalBusiness, FAQ, Person)</li>
+          <li>XML sitemap and URL structure planning</li>
+          <li>Keyword cannibalization audits</li>
+          <li>Image SEO</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>SEO Strategy and Content</h3>
+        <ul>
+          <li>Google Search Console and Semrush analysis</li>
+          <li>Local SEO: Google Business Profile, citations, location pages</li>
+          <li>Optimizing content for Google AI Overviews</li>
+          <li>Content calendars and blog briefs</li>
+          <li>Competitor and content gap analysis</li>
+          <li>llms.txt creation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Lead Management and Reporting</h3>
+        <ul>
+          <li>Lead scoring systems</li>
+          <li>Cost per qualified lead measurement</li>
+          <li>Lead trackers from website form submissions</li>
+          <li>Monthly performance reports</li>
+          <li>Client-ready summaries and recommendations</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Client and Project Management</h3>
+        <ul>
+          <li>Direct communication with business owners in Canada and the UK</li>
+          <li>Turning business goals into SEO and ads strategy</li>
+          <li>Working with developers through structured change requests</li>
+          <li>AI-assisted workflows for website builds and ads management</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tools">
+      <span class="chip">Google Ads</span>
+      <span class="chip">Google Search Console</span>
+      <span class="chip">GA4</span>
+      <span class="chip">Google Tag Manager</span>
+      <span class="chip">Semrush</span>
+      <span class="chip">Screaming Frog</span>
+      <span class="chip">WordPress</span>
+      <span class="chip">Elementor</span>
+      <span class="chip">Yoast SEO</span>
+      <span class="chip">Google Business Profile</span>
+      <span class="chip">Claude and AI tools</span>
     </div>
   </div>
 </section>
