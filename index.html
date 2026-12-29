@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Popy Akter | SEO Manager, Google Ads &amp; AI Website Specialist</title>
-<meta name="description" content="SEO Manager with 4+ years and 70+ websites. Technical SEO, local SEO, Google Ads and AI-built websites that turn search into booked clients. Open to remote roles.">
+<title>Popy Akter | SEO Manager, Technical SEO, GEO &amp; Google Ads</title>
+<meta name="description" content="Popy Akter, SEO Manager: technical SEO, dynamic schema, GEO and AI search, Google Ads and AI-built websites across 50+ client sites. +173% top-3 rankings in 12 months. Open to remote roles.">
 <link rel="canonical" href="https://popyakterseo.github.io/">
 <meta name="theme-color" content="#05060b">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Popy Akter | SEO Manager, Google Ads & AI Websites">
-<meta property="og:description" content="4+ years of SEO, 70+ websites, Google Ads and AI-built websites. Open to remote SEO roles.">
+<meta property="og:title" content="Popy Akter | SEO Manager, Technical SEO, GEO & Google Ads">
+<meta property="og:description" content="Technical SEO, GEO and Google Ads across 50+ client websites. +173% top-3 rankings in 12 months. Open to remote SEO roles.">
 <meta property="og:url" content="https://popyakterseo.github.io/">
-<meta property="og:image" content="https://popyakterseo.github.io/img/northridge.webp">
+<meta property="og:image" content="https://popyakterseo.github.io/Portfolio/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Popy Akter","jobTitle":"SEO Manager","url":"https://popyakterseo.github.io/","email":"mailto:popyakter4407@gmail.com","worksFor":{"@type":"Organization","name":"Cansoft Technologies"},"knowsAbout":["Technical SEO","Local SEO","Google Ads","Conversion rate optimization","Generative engine optimization","Schema markup","AI website development"],"sameAs":["https://www.linkedin.com/in/popy-akter-tj","https://github.com/popyakterseo"]}
+{"@context":"https://schema.org","@type":"Person","name":"Popy Akter","jobTitle":"SEO Manager","url":"https://popyakterseo.github.io/","email":"mailto:popyakter4407@gmail.com","worksFor":{"@type":"Organization","name":"Cansoft Technologies"},"knowsAbout":["Technical SEO","Local SEO","Google Ads","Generative engine optimization","Answer engine optimization","Schema markup","AI website development"],"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Dhaka"},"telephone":"+8801924798350","sameAs":["https://www.linkedin.com/in/popy-akter-tj/","https://github.com/popyakterseo"]}
 </script>
 <style>
 :root{
@@ -96,8 +96,10 @@ nav.main a:hover,nav.main a.on{color:var(--text);background:rgba(139,92,246,.12)
 
 /* full-page mode (desktop) */
 html.fp,html.fp body{height:100%;overflow:hidden;overscroll-behavior:none}
-html.fp main{position:fixed;left:0;right:0;top:0;transition:transform 1.05s cubic-bezier(.77,0,.18,1);will-change:transform}
-html.fp .page{height:100vh;min-height:0;padding-top:calc(var(--hdr) + 20px);padding-bottom:30px;overflow:hidden}
+html.fp{scroll-snap-type:none!important}
+html.fp body{touch-action:pan-x}
+html.fp main{position:fixed;left:0;right:0;top:0;transition:transform 1.05s cubic-bezier(.77,0,.18,1);will-change:transform;backface-visibility:hidden}
+html.fp .page{height:var(--ph,100vh);min-height:0;padding-top:calc(var(--hdr) + 20px);padding-bottom:30px;overflow:hidden}
 .fp-progress{display:none}
 html.fp .fp-progress{display:block;position:fixed;left:0;top:var(--hdr);height:2px;background:var(--iri);z-index:61;transition:width 1.05s cubic-bezier(.77,0,.18,1)}
 
@@ -438,7 +440,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   .node span{font-size:.56rem;padding:4px 7px}
   .core-hud{display:none}
   .status{font-size:.72rem;padding:6px 11px}
-  .hero .who{margin:12px 0 6px;font-size:.66rem}
+  .hero .who{display:none}
   .hero h1{margin-bottom:10px}
   .hero .lead{font-size:.92rem}
   .typed{font-size:.72rem;margin-top:8px}
@@ -523,10 +525,13 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   .links{margin-top:10px;gap:6px;grid-template-columns:1fr 1fr}
   .lk{padding:9px 10px;gap:8px}
   .lk .ic{width:30px;height:30px}
-  .lk small,.lk .copy{display:none}
-  .lk b{font-size:.8rem}
+  .lk small,.lk .copy,.lk .ic{display:none}
+  .lk b{font-size:.76rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .lk>span:last-of-type{min-width:0}
+  .lk{justify-content:center;text-align:center}
   form.hire{padding:16px}
-  .hire .hd{margin-bottom:10px}
+  .hire .hd{display:none}
+  .hire .fine{display:none}
   .need{margin-bottom:8px;gap:6px}
   .need button{padding:7px 10px;font-size:.76rem}
   .fld{margin-bottom:7px}
@@ -535,6 +540,11 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   footer{margin-top:10px;padding-top:8px;font-size:.58rem}
   .page-tr{position:fixed;inset:0;pointer-events:none;z-index:59;background:linear-gradient(180deg,transparent,rgba(139,92,246,.14),transparent);height:30vh;transform:translateY(-40vh)}
   .page-tr.go{animation:pt .7s ease}
+  html.fp .page-tr{display:none}
+  html.fp main{transition-duration:.75s;transition-timing-function:cubic-bezier(.22,.8,.2,1)}
+  html.fp .page{padding:calc(var(--hdr) + 14px) 0 calc(40px + env(safe-area-inset-bottom))}
+  html.fp .fp-progress{top:var(--hdr)}
+  .noise{display:none}
   @keyframes pt{to{transform:translateY(120vh)}}
 }
 @media (max-width:760px) and (max-height:700px){
@@ -558,7 +568,8 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   .res-card:not(.first){display:none}
   .tl p{display:none}
   .slist li:nth-child(n+5){display:none}
-  .fld textarea{height:44px}
+  .fld textarea{height:40px}
+  .need{display:none}
   .style{display:none}
   .wdesc p{display:none}
 }
@@ -569,6 +580,264 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   .chart .area,.chart .pt{opacity:1}
   #boot{display:none}
 }
+
+/* ===== merged portfolio additions ===== */
+.loc{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--dim);margin-left:10px}
+.stats.five{grid-template-columns:repeat(4,auto)}
+
+/* 02 results dashboard */
+.dash{display:grid;grid-template-columns:1.35fr .65fr;gap:18px}
+.dash-main{padding:26px}
+.dash-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.dash-head h3{font-size:1.25rem;margin-top:6px}
+.dash-head .src{font-family:var(--mono);font-size:.64rem;color:var(--dim);text-align:right;line-height:1.6}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.met{padding:16px;border-radius:14px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.met small{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.met .ft{display:flex;align-items:baseline;gap:8px;margin:6px 0 10px;flex-wrap:wrap}
+.met .from{font-family:var(--head);font-size:1rem;color:var(--muted)}
+.met .to{font-family:var(--head);font-size:1.6rem;font-weight:600}
+.met .up{font-family:var(--mono);font-size:.72rem;color:var(--mint);margin-left:auto}
+.bars{display:grid;gap:5px}
+.bars i{display:block;height:6px;border-radius:3px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.bars i b{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;transition:width 1.4s cubic-bezier(.6,.1,.2,1) .6s}
+.bars i:first-child b{background:var(--dim)}
+.bars i:last-child b{background:var(--iri)}
+.active .bars i b{width:var(--w)}
+.dash-side{display:grid;gap:18px;align-content:stretch}
+.kpi{padding:22px;display:flex;flex-direction:column;justify-content:center}
+.kpi .big{font-size:clamp(2.4rem,4.4vw,3.6rem)}
+.kpi p{font-size:.88rem}
+.dash-link{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--mono);font-size:.76rem;color:var(--cyan);text-decoration:none}
+.dash-link svg{width:14px;height:14px}
+.principles{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.principles span{font-family:var(--mono);font-size:.68rem;padding:6px 10px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
+
+/* 03 case studies */
+.cases{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}
+.ctabs{display:grid;gap:6px;align-content:start}
+.ctab{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;text-align:left;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.02);cursor:pointer;transition:all .25s}
+.ctab .n{font-family:var(--mono);font-size:.68rem;color:var(--dim)}
+.ctab b{font-size:.9rem;line-height:1.3}
+.ctab small{display:block;font-family:var(--mono);font-size:.62rem;color:var(--dim);letter-spacing:.04em;margin-top:2px}
+.ctab:hover{border-color:var(--line-2)}
+.ctab.on{border-color:rgba(167,139,250,.55);background:linear-gradient(100deg,rgba(139,92,246,.16),rgba(34,211,238,.05))}
+.ctab.on .n{color:var(--cyan)}
+.cpanel{padding:26px;display:flex;flex-direction:column}
+.cpanel .cl{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;color:var(--cyan);text-transform:uppercase}
+.cpanel h3{font-size:1.35rem;margin:8px 0 14px}
+.cbody{transition:opacity .25s}
+.cbody.swap{opacity:0}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.cgrid div small{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--dim);margin-bottom:4px;text-transform:uppercase}
+.cgrid div p{font-size:.9rem;color:var(--text);line-height:1.5}
+.cmet{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:auto}
+.cmet div{padding:12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.cmet b{display:block;font-family:var(--head);font-size:1.15rem;font-weight:600;line-height:1.1}
+.cmet small{font-size:.74rem;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+.cmore{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-family:var(--mono);font-size:.74rem;color:var(--cyan);text-decoration:none}
+.cmore svg{width:14px;height:14px}
+
+/* 05 google ads */
+.ads{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}
+.ads-left{display:grid;gap:18px;align-content:start}
+.ads-kpi{padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ads-kpi .lab{grid-column:1/-1;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.ads-kpi b{display:block;font-family:var(--head);font-size:2rem;font-weight:700;letter-spacing:-.03em}
+.ads-kpi small{color:var(--muted);font-size:.82rem}
+.ads-rb{padding:20px}
+.ads-rb h3{font-size:1rem;margin:8px 0 10px}
+.check8{padding:22px}
+.check8 .kicker{display:block;margin-bottom:12px}
+.c8{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c8 li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.02);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s,border-color .3s}
+.active .c8 li{opacity:1;transform:none}
+.c8 li:hover{border-color:rgba(34,211,238,.4)}
+.c8 li i{font-style:normal;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-family:var(--mono);font-size:.72rem;background:rgba(34,211,238,.12);color:var(--cyan)}
+.c8 li b{display:block;font-size:.9rem}
+.c8 li span{font-size:.8rem;color:var(--muted);line-height:1.4;display:block;margin-top:2px}
+
+/* 06 clients */
+.cl-marq{margin-bottom:22px}
+.cl-marq .track span{font-family:var(--head);font-size:1rem;font-weight:500;border:0;background:none;padding:0 6px;color:var(--muted)}
+.cl-marq .track span::after{content:"\2726";margin-left:18px;color:var(--violet-l)}
+.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sector{padding:20px}
+.sector h3{font-size:.95rem;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.sector h3 span{font-family:var(--mono);font-size:.66rem;color:var(--dim);font-weight:400}
+.sector ul{list-style:none;display:grid;gap:6px}
+.sector a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:9px;text-decoration:none;font-size:.88rem;font-weight:600;background:rgba(255,255,255,.02);border:1px solid var(--line);transition:all .2s}
+.sector a:hover{border-color:rgba(34,211,238,.45);color:var(--cyan);transform:translateX(4px)}
+.sector a svg{width:13px;height:13px;flex:none;opacity:.6}
+.cl-note{font-size:.84rem;margin-top:16px}
+
+/* 08 documents */
+.docs{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.doc{padding:22px;display:flex;flex-direction:column}
+.doc .dn{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim)}
+.doc h3{font-size:1.02rem;margin:10px 0 8px}
+.doc p{font-size:.86rem;margin-bottom:14px}
+.doc .dl{display:grid;gap:6px;margin-top:auto}
+.doc .dl a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:10px;border:1px solid var(--line-2);text-decoration:none;font-size:.86rem;font-weight:600;transition:all .2s}
+.doc .dl a:hover{border-color:var(--cyan);color:var(--cyan)}
+.doc .dl a svg{width:14px;height:14px;flex:none}
+.doc.feat{grid-row:span 2}
+.doc.feat .mm{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 16px}
+.doc.feat .mm div{padding:12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.doc.feat .mm b{display:block;font-family:var(--head);font-size:1.1rem}
+.doc.feat .mm small{font-size:.74rem;color:var(--muted)}
+
+/* 09 experience + credentials */
+.exp2{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:start}
+.tl .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tl .tags span{font-family:var(--mono);font-size:.6rem;padding:3px 7px;border-radius:5px;border:1px solid var(--line);color:var(--dim)}
+.tl li.early h3{font-size:.95rem}
+.creds{display:grid;gap:14px}
+.cred{padding:18px 20px}
+.cred .kicker{display:block;margin-bottom:10px}
+.cred ul{list-style:none;display:grid;gap:8px}
+.cred li{font-size:.9rem;color:var(--text);display:flex;justify-content:space-between;gap:10px}
+.cred li small{color:var(--muted);font-size:.8rem;text-align:right}
+.award{display:flex;align-items:center;gap:16px}
+.award b{font-family:var(--head);font-size:2rem;font-weight:700;letter-spacing:-.03em}
+.award div{font-size:.86rem;color:var(--muted);line-height:1.4}
+.award div strong{color:var(--text);display:block}
+
+@media (max-width:1100px){.sectors{grid-template-columns:1fr 1fr}.docs{grid-template-columns:1fr 1fr}.doc.feat{grid-row:auto;grid-column:1/-1}}
+@media (max-width:960px){.dash,.cases,.ads,.exp2{grid-template-columns:1fr}}
+
+/* laptop heights for new pages */
+@media (min-width:761px) and (max-height:860px){
+  html.fp .dash-main{padding:20px}
+  html.fp .dash-head{margin-bottom:12px}
+  html.fp .met{padding:12px 14px}
+  html.fp .met .to{font-size:1.35rem}
+  html.fp .met .ft{margin:4px 0 8px}
+  html.fp .kpi{padding:18px}
+  html.fp .cpanel{padding:20px}
+  html.fp .cpanel h3{font-size:1.15rem;margin:6px 0 10px}
+  html.fp .ctab{padding:9px 12px}
+  html.fp .ads-kpi,html.fp .ads-rb,html.fp .check8{padding:18px}
+  html.fp .c8 li{padding:10px}
+  html.fp .cl-marq{margin-bottom:14px}
+  html.fp .sector{padding:16px}
+  html.fp .sector a{padding:6px 10px}
+  html.fp .doc{padding:18px}
+  html.fp .cred{padding:14px 18px}
+}
+@media (min-width:761px) and (max-height:820px){
+  html.fp .ctab small,html.fp .principles,html.fp .c8 li span,html.fp .cl-note,html.fp .doc p{display:none}
+  html.fp .cgrid div p{font-size:.84rem}
+  html.fp .tl .tags{display:none}
+  html.fp .tl li.early{display:none}
+  html.fp .dash-head h3{font-size:1.05rem}
+  html.fp .kpi p{display:none}
+  html.fp .ads-rb .checks li:nth-child(3){display:none}
+}
+@media (min-width:761px) and (max-height:700px){
+  html.fp .ctab{padding:6px 12px}
+  html.fp .cpanel .cl{display:none}
+  html.fp .ctab b{font-size:.84rem}
+  html.fp .ctabs{gap:5px}
+}
+@media (min-width:761px) and (max-height:660px){
+  html.fp .cgrid{display:none}
+  html.fp .bars{display:none}
+  html.fp .ads-rb{display:none}
+  html.fp .cred:nth-child(3){display:none}
+  html.fp .cl-marq{display:none}
+}
+
+/* mobile for new pages */
+@media (max-width:760px){
+  .hero .loc{display:none}
+  .stats.five{grid-template-columns:repeat(4,1fr)}
+  .dash{gap:10px}
+  .dash-main{padding:14px}
+  .dash-head{margin-bottom:10px}
+  .dash-head .src{display:none}
+  .dash-head h3{font-size:.95rem;margin-top:2px}
+  .metrics{gap:8px}
+  .met{padding:10px}
+  .met .ft{margin:2px 0 6px;gap:5px}
+  .met .from{font-size:.78rem}
+  .met .to{font-size:1.1rem}
+  .met .up{font-size:.62rem}
+  .met small{font-size:.56rem}
+  .dash-side{grid-template-columns:1fr 1fr;gap:10px}
+  .kpi{padding:12px}
+  .kpi .big{font-size:1.7rem;margin:2px 0}
+  .kpi p{font-size:.72rem;line-height:1.35}
+  .kpi .kicker{font-size:.54rem}
+  .dash-link,.principles{display:none}
+  .cases{gap:10px}
+  .ctabs{display:flex;overflow-x:auto;gap:6px;scrollbar-width:none;margin:0 -26px 0 -18px;padding:0 26px 4px 18px}
+  .ctabs::-webkit-scrollbar{display:none}
+  .ctab{flex:none;grid-template-columns:auto auto;padding:8px 12px;border-radius:999px}
+  .ctab b{font-size:.76rem;white-space:nowrap}
+  .ctab small{display:none}
+  .cpanel{padding:14px}
+  .cpanel h3{font-size:1rem;margin:4px 0 8px}
+  .cgrid{grid-template-columns:1fr;gap:6px;margin-bottom:10px}
+  .cgrid div p{font-size:.8rem;line-height:1.4}
+  .cmet{grid-template-columns:1fr 1fr;gap:6px}
+  .cmet div{padding:8px 10px}
+  .cmet b{font-size:.98rem}
+  .cmet small{font-size:.66rem}
+  .cmore{margin-top:8px;font-size:.68rem}
+  .ads{gap:10px}
+  .ads-left{gap:10px}
+  .ads-kpi{padding:14px;gap:8px}
+  .ads-kpi b{font-size:1.5rem}
+  .ads-rb{display:none}
+  .check8{padding:14px}
+  .c8{gap:6px}
+  .c8 li{padding:8px;gap:8px}
+  .c8 li b{font-size:.78rem}
+  .c8 li span{display:none}
+  .c8 li i{width:22px;height:22px;font-size:.62rem}
+  .cl-marq{margin-bottom:10px}
+  .cl-marq .track span{font-size:.82rem}
+  .sectors{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -26px 0 -18px;padding:4px 26px 8px 18px;scrollbar-width:none}
+  .sectors::-webkit-scrollbar{display:none}
+  .sector{flex:0 0 78%;scroll-snap-align:center;padding:14px}
+  .cl-note{font-size:.74rem;margin-top:8px}
+  .docs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -26px 0 -18px;padding:4px 26px 8px 18px;scrollbar-width:none}
+  .docs::-webkit-scrollbar{display:none}
+  .doc{flex:0 0 82%;scroll-snap-align:center;padding:16px}
+  .doc p{font-size:.8rem}
+  .doc.feat .mm{gap:6px}
+  .doc.feat .mm div{padding:8px}
+  .exp2{gap:10px}
+  .tl .tags{display:none}
+  .tl li.early{display:none}
+  .creds{grid-template-columns:1fr 1fr;gap:8px}
+  .cred{padding:10px 12px}
+  .cred .kicker{font-size:.54rem;margin-bottom:6px}
+  .cred li{font-size:.74rem;flex-direction:column;gap:0}
+  .cred li small{text-align:left;font-size:.66rem}
+  .cred.langs{display:none}
+  .award b{font-size:1.4rem}
+  .award div{font-size:.7rem}
+  .award{gap:8px}
+}
+@media (max-width:760px) and (max-height:700px){
+  .bars{display:none}
+  .kpi p{display:none}
+  .cgrid div:last-child{display:none}
+  .cred.edu li:nth-child(3){display:none}
+}
+
+/* expertise: chips on top, panel below */
+#p4 .skills{grid-template-columns:1fr;gap:14px}
+#p4 .stabs{display:flex;flex-wrap:wrap;gap:6px}
+#p4 .stab{padding:8px 13px;border-radius:999px;font-size:.82rem;gap:8px}
+#p4 .stab small{display:none}
+#p4 .stab .n{width:auto;font-size:.64rem}
+#p4 .slist{grid-template-columns:1fr 1fr}
+@media (max-width:760px){#p4 .stabs{flex-wrap:nowrap}#p4 .slist{grid-template-columns:1fr}}
+@media (min-width:900px){html.fp .sectors{grid-template-columns:repeat(4,1fr)}html.fp .docs{grid-template-columns:1.2fr 1fr 1fr}html.fp .doc.feat{grid-row:span 2;grid-column:auto}}
+.measuring .in-el,.measuring .checks li,.measuring .c8 li{transform:none!important;transition:none!important}
 </style>
 </head>
 <body>
@@ -585,6 +854,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></symbol>
   <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0012 2z"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M9 14h6M9 18h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v13M6 11l6 6 6-6M5 20h14"/></symbol>
 </svg>
 
@@ -592,55 +862,55 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   <div class="wrap">
     <a class="brand" href="#p1" aria-label="Popy Akter, home"><span class="mk">PA</span><span><b>Popy Akter</b><small>SEO // ADS // AI WEB</small></span></a>
     <nav class="main" aria-label="Main">
-      <a href="#p2">Results</a><a href="#p3">Services</a><a href="#p4">Skills</a><a href="#p5">Work</a><a href="#p6">Experience</a>
+      <a href="#p2">Results</a><a href="#p3">Cases</a><a href="#p4">Expertise</a><a href="#p6">Clients</a><a href="#p7">Builds</a><a href="#p9">Experience</a>
     </nav>
     <div class="hcta">
-      <a class="btn btn-ghost btn-sm" href="Portfolio/cv.html" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>CV</a>
-      <a class="btn btn-iri btn-sm" href="#p7">Hire Me</a>
+      <a class="btn btn-ghost btn-sm" href="/Portfolio/cv.html" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>CV</a>
+      <a class="btn btn-iri btn-sm" href="#p10">Hire Me</a>
     </div>
   </div>
 </header>
 
 <nav class="pager" id="pager" aria-label="Pages">
-  <a href="#p1" data-p="p1">01 INTRO<i></i></a><a href="#p2" data-p="p2">02 RESULTS<i></i></a><a href="#p3" data-p="p3">03 SERVICES<i></i></a><a href="#p4" data-p="p4">04 SKILLS<i></i></a><a href="#p5" data-p="p5">05 WORK<i></i></a><a href="#p6" data-p="p6">06 EXPERIENCE<i></i></a><a href="#p7" data-p="p7">07 CONTACT<i></i></a>
+  <a href="#p1" data-p="p1">01 INTRO<i></i></a><a href="#p2" data-p="p2">02 RESULTS<i></i></a><a href="#p3" data-p="p3">03 CASES<i></i></a><a href="#p4" data-p="p4">04 EXPERTISE<i></i></a><a href="#p5" data-p="p5">05 GOOGLE ADS<i></i></a><a href="#p6" data-p="p6">06 CLIENTS<i></i></a><a href="#p7" data-p="p7">07 AI BUILDS<i></i></a><a href="#p8" data-p="p8">08 DOCUMENTS<i></i></a><a href="#p9" data-p="p9">09 EXPERIENCE<i></i></a><a href="#p10" data-p="p10">10 CONTACT<i></i></a>
 </nav>
-<div class="pcount" id="pcount"><b>01</b> / 07</div>
+<div class="pcount" id="pcount"><b>01</b> / 10</div>
 
 <main>
 <!-- 01 HERO -->
 <section class="page hero" id="p1">
   <div class="wrap grid">
     <div>
-      <span class="status in-el"><i></i>Open to remote SEO roles &amp; projects</span>
-      <div class="who in-el d1"><b>Popy Akter</b> // SEO Manager &middot; Google Ads &middot; AI Websites</div>
-      <h1 class="in-el d1"><span data-scramble>I turn search into</span> <span class="iri">booked clients.</span></h1>
-      <p class="lead in-el d2">Technical SEO, local SEO, Google Ads and AI-built websites for service businesses in Canada and the UK. I find what's costing you leads, fix it, and prove it with numbers.</p>
+      <span class="status in-el"><i></i>Open to remote SEO roles &amp; projects</span><span class="loc in-el">DHAKA &middot; VANCOUVER &middot; REMOTE</span>
+      <div class="who in-el d1"><b>Popy Akter</b> // SEO Manager &middot; Technical SEO, AEO &amp; GEO &middot; Google Ads</div>
+      <h1 class="in-el d1"><span data-scramble>SEO is not rankings.</span> <span class="iri">SEO is revenue.</span></h1>
+      <p class="lead in-el d2">Organic and paid growth across 50+ client websites in Canada, the US and the UK. Technical foundations, dynamic schema, Google Ads run to each client's goals, and content built to rank on Google and get cited by AI answer engines. Measured in verified leads, not impressions.</p>
       <div class="typed in-el d3" id="typed" aria-hidden="true"></div>
       <div class="acts in-el d3">
-        <a class="btn btn-iri" href="#p7">Hire Me <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-ghost" href="Portfolio/cv.html" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>View CV</a>
-        <a class="btn btn-ghost res" href="#p2">See Results</a>
+        <a class="btn btn-iri" href="#p10">Hire Me <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="/Portfolio/cv.html" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>View CV</a>
+        <a class="btn btn-ghost res" href="#p3">Case Studies</a>
       </div>
-      <div class="stats in-el d4">
-        <div><b data-count="4">0</b><small>Years SEO</small></div>
-        <div><b><span data-count="70">0</span>+</b><small>Websites</small></div>
-        <div><b><span data-count="10">0</span>+</b><small>Active clients</small></div>
-        <div><b data-count="2">0</b><small>Countries</small></div>
+      <div class="stats five in-el d4">
+        <div><b>+<span data-count="173">0</span>%</b><small>Top-3 rankings, 12 mo</small></div>
+        <div><b><span data-count="50">0</span>+</b><small>Client websites</small></div>
+        <div><b data-count="3">0</b><small>Markets: CA, US, UK</small></div>
+        <div><b>$39</b><small>Ads cost / conversion</small></div>
       </div>
     </div>
     <div class="core in-el d2" id="core" aria-hidden="true">
       <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="ring r4"></div>
       <div class="orbit">
-        <div class="node" style="--a:0deg"><span>SEO</span></div>
+        <div class="node" style="--a:0deg"><span>TECHNICAL SEO</span></div>
         <div class="node" style="--a:60deg"><span>GOOGLE ADS</span></div>
-        <div class="node" style="--a:120deg"><span>CRO</span></div>
-        <div class="node" style="--a:180deg"><span>GEO / AI SEARCH</span></div>
-        <div class="node" style="--a:240deg"><span>SCHEMA</span></div>
+        <div class="node" style="--a:120deg"><span>GEO / AEO</span></div>
+        <div class="node" style="--a:180deg"><span>SCHEMA</span></div>
+        <div class="node" style="--a:240deg"><span>LOCAL SEO</span></div>
         <div class="node" style="--a:300deg"><span>AI WEBSITES</span></div>
       </div>
       <div class="orb"><div class="eye" id="eye"></div></div>
       <div class="core-hud tl">MODEL <b>POPY-SEO v4</b><br>STATUS <b>ONLINE</b></div>
-      <div class="core-hud br">SITES OPTIMIZED <b>70+</b><br>FOCUS <b>LEADS</b></div>
+      <div class="core-hud br">CLIENT SITES <b>50+</b><br>FOCUS <b>VERIFIED LEADS</b></div>
     </div>
   </div>
   <div class="hint" aria-hidden="true"><i></i><span id="hintTxt">SCROLL</span></div>
@@ -649,87 +919,86 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
 <!-- 02 RESULTS -->
 <section class="page" id="p2">
   <div class="wrap">
-    <div class="ph"><span class="tag in-el">02 <span class="n">// Results</span></span><h2 class="in-el d1" data-scramble>Proof, not promises</h2><p class="in-el d2">Real client outcomes. Names are kept private, and the full write-ups are on GitHub.</p></div>
-    <div class="results">
-      <div class="res-main card glow in-el d2">
-        <div class="top">
-          <div><span class="kicker">Psychology clinic // Local SEO</span><div class="big iri">+<span data-count="121">0</span>%</div><h3>Google clicks in 3 months</h3><p>Five core service pages moved from page three or lower to page one.</p></div>
+    <div class="ph"><span class="tag in-el">02 <span class="n">// Measured outcomes</span></span><h2 class="in-el d1" data-scramble>12-month client growth</h2><p class="in-el d2">A flat baseline through early 2025, then sustained acceleration into 2026. A strategy compounding, not spiking.</p></div>
+    <div class="dash">
+      <div class="dash-main card glow in-el d2">
+        <div class="dash-head"><div><span class="kicker">Client // Willowgreen Dental, Saskatoon</span><h3>June 2025 vs June 2026</h3></div><div class="src">SOURCE // SEMRUSH, GSC, GA4<br>PERIOD // MAY 2025 TO MAY 2026</div></div>
+        <div class="metrics">
+          <div class="met"><small>Top-3 positions</small><div class="ft"><span class="from">49 &rarr;</span><span class="to iri">134</span><span class="up">+173%</span></div><div class="bars"><i><b style="--w:36%"></b></i><i><b style="--w:100%"></b></i></div></div>
+          <div class="met"><small>Organic traffic / mo</small><div class="ft"><span class="from">1.8K &rarr;</span><span class="to iri">4.5K</span><span class="up">+150%</span></div><div class="bars"><i><b style="--w:40%"></b></i><i><b style="--w:100%"></b></i></div></div>
+          <div class="met"><small>Search Console clicks</small><div class="ft"><span class="from">818 &rarr;</span><span class="to iri">1.5K</span><span class="up">+85%</span></div><div class="bars"><i><b style="--w:54%"></b></i><i><b style="--w:100%"></b></i></div></div>
+          <div class="met"><small>Average position</small><div class="ft"><span class="from">19.5 &rarr;</span><span class="to iri">11</span><span class="up">8.5 places up</span></div><div class="bars"><i><b style="--w:44%"></b></i><i><b style="--w:78%"></b></i></div></div>
         </div>
-        <div class="chart">
-          <svg viewBox="0 0 520 170" preserveAspectRatio="none" aria-label="Average position improved from 27.7 to 9.3">
-            <defs>
-              <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#34f5c5"/></linearGradient>
-              <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
-            </defs>
-            <line class="axis" x1="0" y1="20" x2="520" y2="20"/><line class="axis" x1="0" y1="85" x2="520" y2="85"/><line class="axis" x1="0" y1="150" x2="520" y2="150"/>
-            <path class="area" d="M10,140 C80,138 120,120 170,110 S260,80 300,64 S400,40 440,34 L510,28 L510,160 L10,160 Z"/>
-            <path class="line" d="M10,140 C80,138 120,120 170,110 S260,80 300,64 S400,40 440,34 L510,28"/>
-            <circle class="pt" cx="10" cy="140" r="5" fill="#f472b6"/><circle class="pt" cx="510" cy="28" r="6" fill="#34f5c5"/>
-            <text class="lbl pt" x="16" y="128">POS 27.7</text><text class="lbl pt" x="452" y="20">POS 9.3</text>
-          </svg>
-        </div>
-        <div class="mini-stats"><div><b>27.7 &rarr; 9.3</b>Avg position</div><div><b>5</b>Pages to page one</div><div><b>3 mo</b>Timeframe</div></div>
-        <a class="res-link" href="https://github.com/popyakterseo/case-studies" target="_blank" rel="noopener">Read the case study <svg><use href="#i-arrow"/></svg></a>
+        <a class="dash-link" href="/Portfolio/willowgreen-dental-seo-case-study.html" target="_blank" rel="noopener">Read the full 12-month case study <svg><use href="#i-arrow"/></svg></a>
       </div>
-      <div class="res-side">
-        <div class="res-card card first in-el d3">
-          <div class="row"><span class="kicker">Home builder // Google Ads</span><span class="pill">REBUILD</span></div>
-          <h3>From wasted spend to tracked, qualified leads</h3>
-          <div class="before-after"><div class="ba bad"><small>BEFORE</small><b>$448 / 0 conv.</b></div><span class="arrow">&rarr;</span><div class="ba good"><small>AFTER</small><b>Tracked leads</b></div></div>
-          <ul class="checks">
-            <li><svg><use href="#i-check"/></svg>76 negative keywords to stop wasted clicks</li>
-            <li><svg><use href="#i-check"/></svg>Conversion tracking fixed end to end</li>
-            <li><svg><use href="#i-check"/></svg>2 landing pages rebuilt with lead qualification</li>
-          </ul>
-          <a class="res-link" href="https://github.com/popyakterseo/case-studies/blob/main/google-ads-home-builder-bc.md" target="_blank" rel="noopener">Read the case study <svg><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="res-card card third in-el d4">
-          <div class="row"><span class="kicker">Since 2022</span><span class="pill">SCALE</span></div>
-          <h3><span class="iri">70+ websites</span> across 8+ industries</h3>
-          <div class="industries"><span>Roofing</span><span>HVAC</span><span>Plumbing</span><span>Therapy</span><span>Home builders</span><span>Accounting</span><span>Retail</span><span>Tourism</span></div>
-        </div>
+      <div class="dash-side">
+        <div class="kpi card in-el d3"><span class="kicker">Google Ads // same client</span><div class="big iri">$39.34</div><p>Cost per conversion, with an 11.43% click-through rate.</p></div>
+        <div class="kpi card in-el d4"><span class="kicker">Everflow // lead truth</span><div class="big iri">+<span data-count="74">0</span>%</div><p>Verified leads year over year, with a record 103 in one month.</p></div>
       </div>
     </div>
+    <div class="principles in-el d4"><span>01 Technical foundations before tactics</span><span>02 Search intent maps to revenue intent</span><span>03 AI accelerates, judgement stays human</span><span>04 Verify the lead before reporting the win</span></div>
   </div>
 </section>
 
-<!-- 03 SERVICES -->
+<!-- 03 CASE STUDIES -->
 <section class="page" id="p3">
   <div class="wrap">
-    <div class="ph"><span class="tag in-el">03 <span class="n">// Services</span></span><h2 class="in-el d1" data-scramble>What I bring to your team</h2><p class="in-el d2">End to end search growth, from the first audit to the finished website.</p></div>
-    <div class="svcs" id="svcs">
-      <div class="svc card in-el d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg></div><h3>Technical SEO audits</h3><p>Crawl, indexation, Core Web Vitals, schema and site structure, with a clear prioritised fix list.</p><div class="chips"><span>Site audits</span><span>Schema</span><span>CWV</span></div></div>
-      <div class="svc card in-el d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div><h3>Local SEO &amp; content</h3><p>Service pages, location pages and blogs planned around real search demand and built to rank.</p><div class="chips"><span>Keywords</span><span>GBP</span><span>Content plans</span></div></div>
-      <div class="svc card in-el d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Google Ads</h3><p>Search campaigns by service and location, tight negatives and conversion tracking that proves ROI.</p><div class="chips"><span>Search ads</span><span>Negatives</span><span>Tracking</span></div></div>
-      <div class="svc card in-el d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M7 9l2 2-2 2M12 13h4"/></svg></div><h3>AI website builds</h3><p>Fast, SEO-ready websites built with AI, from prototype to launch, with animations and CRO built in.</p><div class="chips"><span>Web design</span><span>Prototypes</span><span>CRO</span></div></div>
-      <div class="svc card in-el d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>GEO &amp; AI search</h3><p>Content and schema shaped for Google AI Overviews and AI assistants, plus llms.txt files.</p><div class="chips"><span>AI Overviews</span><span>llms.txt</span><span>Entities</span></div></div>
-      <div class="svc card in-el d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>CRO &amp; lead tracking</h3><p>Find where visitors drop off, fix the calls to action and track every form and call to its source.</p><div class="chips"><span>GA4</span><span>GTM</span><span>Lead scoring</span></div></div>
+    <div class="ph"><span class="tag in-el">03 <span class="n">// Case studies</span></span><h2 class="in-el d1" data-scramble>Selected work</h2></div>
+    <div class="cases">
+      <div class="ctabs in-el d1" id="ctabs" role="tablist"></div>
+      <div class="cpanel card glow in-el d2" aria-live="polite"><div class="cbody" id="cbody"></div></div>
     </div>
-    <div class="dots-x" id="svcDots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
-<!-- 04 SKILLS -->
+<!-- 04 EXPERTISE -->
 <section class="page" id="p4">
   <div class="wrap">
-    <div class="ph"><span class="tag in-el">04 <span class="n">// Skills</span></span><h2 class="in-el d1" data-scramble>Hands-on, from real client work</h2></div>
+    <div class="ph"><span class="tag in-el">04 <span class="n">// Core expertise</span></span><h2 class="in-el d1" data-scramble>13 disciplines, SEO to Ads</h2></div>
     <div class="skills">
       <div class="stabs in-el d1" id="stabs" role="tablist"></div>
       <div class="spanel card glow in-el d2" aria-live="polite">
         <h3 id="sTitle"></h3><div class="sub" id="sSub"></div>
         <ul class="slist" id="sList"></ul>
-        <div class="tools"><span class="kicker">Daily toolkit</span>
-          <div class="marq"><div class="track" id="tools"><span>Google Ads</span><span>Search Console</span><span>GA4</span><span>Tag Manager</span><span>Semrush</span><span>Screaming Frog</span><span>WordPress</span><span>Elementor</span><span>Yoast SEO</span><span>Google Business Profile</span><span>Claude &amp; AI tools</span><span>GitHub</span><span>Vercel</span></div></div>
+        <div class="tools"><span class="kicker">Platforms in daily use</span>
+          <div class="marq"><div class="track" id="tools"><span>Semrush</span><span>Search Console</span><span>Keyword Planner</span><span>GA4</span><span>Microsoft Clarity</span><span>Tag Manager</span><span>Google Ads</span><span>WordPress</span><span>WooCommerce</span><span>Elementor</span><span>HTML, CSS &amp; PHP</span><span>ChatGPT</span><span>Claude</span><span>Perplexity</span><span>Gemini</span><span>Google Stitch</span><span>Pomelli</span></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 05 WORK -->
+<!-- 05 GOOGLE ADS -->
 <section class="page" id="p5">
   <div class="wrap">
-    <div class="ph"><span class="tag in-el">05 <span class="n">// Live work</span></span><h2 class="in-el d1" data-scramble>Websites I built with AI</h2><p class="in-el d2">Live demo sites, each with its own style, schema, animation and lead flow.</p></div>
+    <div class="ph"><span class="tag in-el">05 <span class="n">// Google Ads review</span></span><h2 class="in-el d1" data-scramble>Managed to client goals</h2><p class="in-el d2">Every review starts with one question: are the conversions being counted real?</p></div>
+    <div class="ads">
+      <div class="ads-left">
+        <div class="ads-kpi card glow in-el d1"><span class="lab">Willowgreen Dental // Google Ads</span><div><b class="iri">11.43%</b><small>Click-through rate</small></div><div><b class="iri">$39.34</b><small>Cost per conversion</small></div></div>
+        <div class="ads-rb card in-el d2"><div class="row"><span class="kicker">Home builder // account rebuild</span><span class="pill">REBUILD</span></div>
+          <h3>$448 spent, 0 conversions, then fixed</h3>
+          <ul class="checks"><li><svg><use href="#i-check"/></svg>76 negative keywords to stop wasted clicks</li><li><svg><use href="#i-check"/></svg>Conversion tracking fixed end to end</li><li><svg><use href="#i-check"/></svg>2 landing pages rebuilt with lead qualification</li></ul>
+        </div>
+      </div>
+      <div class="check8 card in-el d2"><span class="kicker">The review checklist // 8 points</span><ol class="c8" id="c8"></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CLIENTS -->
+<section class="page" id="p6">
+  <div class="wrap">
+    <div class="ph"><span class="tag in-el">06 <span class="n">// Client portfolio</span></span><h2 class="in-el d1" data-scramble>Sectors &amp; live work</h2></div>
+    <div class="marq cl-marq in-el d1"><div class="track" id="clMarq"></div></div>
+    <div class="sectors" id="sectors"></div>
+    <p class="cl-note in-el d4">A selection from 50+ sites across Canada, the US and the UK. References and reporting available on request.</p>
+  </div>
+</section>
+
+<!-- 07 AI BUILDS -->
+<section class="page" id="p7">
+  <div class="wrap">
+    <div class="ph"><span class="tag in-el">07 <span class="n">// AI website builds</span></span><h2 class="in-el d1" data-scramble>Websites I built with AI</h2><p class="in-el d2">Live demo sites, each with its own style, schema, animation and lead flow.</p></div>
     <div class="work">
       <div class="stage in-el d2">
         <div class="browser"><div class="bar"><i></i><i></i><i></i><span id="wUrl">ai-website-builds.vercel.app/northridge-roofing</span></div>
@@ -747,42 +1016,57 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   </div>
 </section>
 
-<!-- 06 EXPERIENCE -->
-<section class="page" id="p6">
+<!-- 08 DOCUMENTS -->
+<section class="page" id="p8">
   <div class="wrap">
-    <div class="ph"><span class="tag in-el">06 <span class="n">// Experience</span></span><h2 class="in-el d1" data-scramble>4+ years of growing search</h2></div>
-    <div class="exp">
+    <div class="ph"><span class="tag in-el">08 <span class="n">// Featured documents</span></span><h2 class="in-el d1" data-scramble>Sample deliverables</h2><p class="in-el d2">Real reports and frameworks, the way clients receive them.</p></div>
+    <div class="docs">
+      <div class="doc feat card glow in-el d1"><span class="dn">DOC / 01</span><h3>Willowgreen Dental 12-month SEO case study</h3><p>A year-on-year breakdown from live Search Console, GA4 and Semrush data, with a note on every comparison that is not like for like.</p>
+        <div class="mm"><div><b class="iri">49 &rarr; 134</b><small>Top-3 positions</small></div><div><b class="iri">1.8K &rarr; 4.5K</b><small>Organic traffic</small></div><div><b class="iri">19.5 &rarr; 11</b><small>Avg position</small></div><div><b class="iri">$39.34</b><small>Ads cost / conv.</small></div></div>
+        <div class="dl"><a href="/Portfolio/willowgreen-dental-seo-case-study.html" target="_blank" rel="noopener">View the full case study <svg><use href="#i-arrow"/></svg></a></div></div>
+      <div class="doc card in-el d2"><span class="dn">DOC / 02</span><h3>SEO reporting &amp; schema</h3><p>Monthly client reporting and the structured data logic behind rich results.</p>
+        <div class="dl"><a href="https://drive.google.com/file/d/10IyzdDG114dtQzmWXdNPKY1ZCnJov28O/view?usp=sharing" target="_blank" rel="noopener">SEO performance report <svg><use href="#i-arrow"/></svg></a><a href="https://drive.google.com/file/d/1wvQjGISfmpmEG13zJw6yOCYtxW_ZSP2q/view?usp=sharing" target="_blank" rel="noopener">Advanced schema docs <svg><use href="#i-arrow"/></svg></a></div></div>
+      <div class="doc card in-el d3"><span class="dn">DOC / 03</span><h3>Internal linking strategy</h3><p>Entity mapping, topical clusters and authority flow across large sites.</p>
+        <div class="dl"><a href="https://drive.google.com/file/d/1ax2s-rwdTqpaxlSSHsJVhpCAiQPfeRl2/view?usp=drive_link" target="_blank" rel="noopener">Linking strategy I <svg><use href="#i-arrow"/></svg></a><a href="https://drive.google.com/file/d/1d5vJ64d3nV70mGilj-gUkTqwcGaLOaSF/view?usp=sharing" target="_blank" rel="noopener">Linking strategy II <svg><use href="#i-arrow"/></svg></a></div></div>
+      <div class="doc card in-el d4" style="grid-column:span 2"><span class="dn">DOC / 04</span><h3>Off-page strategy &amp; 6-month backlink roadmap</h3><p>For a Canadian multi-location brand: backlink audit, phased plan, KPI tracker, link targets and a citation master plan.</p>
+        <div class="dl"><a href="https://docs.google.com/spreadsheets/d/1XTJ1BSqipdhzfXgQBky0D9MWmf-Q6C7O/edit?usp=sharing&amp;ouid=110437046627069400645&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener">View the 6-month playbook <svg><use href="#i-arrow"/></svg></a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 EXPERIENCE -->
+<section class="page" id="p9">
+  <div class="wrap">
+    <div class="ph"><span class="tag in-el">09 <span class="n">// Experience &amp; credentials</span></span><h2 class="in-el d1" data-scramble>Growing search since 2022</h2></div>
+    <div class="exp2">
       <ol class="tl in-el d2">
-        <li class="now"><div class="when">DEC 2025 // PRESENT</div><h3>SEO Manager &amp; Client Success Coordinator</h3><div class="org">Cansoft Technologies &middot; Vancouver agency, remote</div><p>Lead SEO, content and technical work for 10+ client websites. Manage Google Ads, direct client communication and AI-powered website builds.</p></li>
-        <li><div class="when">JAN 2024 // DEC 2025</div><h3>Project Manager &amp; Digital Marketing Strategist</h3><div class="org">Cansoft Technologies</div><p>Planned and delivered audits, presentations, content and website projects for clients in Canada and the UK.</p></li>
-        <li><div class="when">2022 // DEC 2023</div><h3>Freelance SEO Specialist</h3><div class="org">Self-employed</div><p>On-page, local and technical SEO for small businesses, which grew into a 70+ website track record.</p></li>
+        <li class="now"><div class="when">DEC 2025 // PRESENT</div><h3>SEO Manager</h3><div class="org">Cansoft Technologies &middot; Vancouver, BC &middot; Remote</div><p>End-to-end SEO across 50+ client sites, Google Ads to client goals, monthly KPI reports to owners, AI-accelerated site builds and dynamic PHP schema.</p><div class="tags"><span>Technical SEO</span><span>GEO &amp; AEO</span><span>Google Ads</span><span>Team leadership</span></div></li>
+        <li><div class="when">MAR 2025 // DEC 2025</div><h3>Project Manager</h3><div class="org">Cansoft Technologies</div><p>Client delivery across dental, home services, real estate and eCommerce. Full rebuilds from demo to launch.</p><div class="tags"><span>Website rebuilds</span><span>Account growth</span></div></li>
+        <li><div class="when">JAN 2024 // MAR 2025</div><h3>Digital Marketing Strategist</h3><div class="org">Cansoft Technologies</div><p>Technical audits, competitor gap analysis and funnel-aligned SEO planning, tracked in GA4 and Clarity.</p><div class="tags"><span>SEO audits</span><span>GA4 &amp; Clarity</span></div></li>
+        <li class="early"><div class="when">2017 // 2023</div><h3>Earlier roles</h3><div class="org">Freelance SEO &middot; Youth School for Social Entrepreneurs &middot; Euro Bangla IT</div><p>Freelance SEO for small businesses, plus operations, coordination and data work.</p></li>
       </ol>
-      <div class="style card in-el d3">
-        <h3>How I work</h3>
-        <ul>
-          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div>Works North American business hours<small>Fully remote, already embedded with a Canadian team</small></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><div>Talks directly with business owners<small>Turns goals into clear SEO and ads plans</small></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span><div>AI-assisted, human-checked<small>Ships faster without cutting corners</small></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div>Reports in numbers clients understand<small>Leads, cost per lead and rankings</small></div></li>
-        </ul>
+      <div class="creds">
+        <div class="cred card glow in-el d3"><span class="kicker">Recognition</span><div class="award"><b class="iri">90.74</b><div><strong>2025 annual evaluation</strong>Distinction &middot; Best Scorer &amp; Team Lead</div></div></div>
+        <div class="cred edu card in-el d4"><span class="kicker">Education</span><ul><li>MBA, Management<small>University of Dhaka</small></li><li>BBA, Management<small>University of Dhaka</small></li><li>Professional Digital Marketing<small>Creative IT Institute</small></li></ul></div>
+        <div class="cred langs card in-el d5"><span class="kicker">Languages</span><ul><li>English<small>Fluent</small></li><li>Bengali<small>Native</small></li><li>Hindi<small>Basic</small></li></ul></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 07 CONTACT -->
-<section class="page" id="p7">
+<!-- 10 CONTACT -->
+<section class="page" id="p10">
   <div class="wrap">
     <div class="contact">
       <div>
-        <span class="tag in-el">07 <span class="n">// Contact</span></span>
-        <h2 class="in-el d1"><span data-scramble>Let's build your next</span> <span class="iri">growth win.</span></h2>
-        <p class="lead-txt in-el d2">Hiring for an SEO role or need help with a project? Send a message and I'll reply within one business day.</p>
+        <span class="tag in-el">10 <span class="n">// Contact</span></span>
+        <h2 class="in-el d1"><span data-scramble>Let's move your</span> <span class="iri">business forward.</span></h2>
+        <p class="lead-txt in-el d2">Have a role or project where organic and paid growth need to actually move the business? Send a message and I'll reply within one business day.</p>
         <div class="links in-el d3">
           <a class="lk" href="mailto:popyakter4407@gmail.com" data-ev="email"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>EMAIL</small><b>popyakter4407@gmail.com</b></span><button type="button" class="copy" id="copyBtn">COPY</button></a>
-          <a class="lk" href="https://www.linkedin.com/in/popy-akter-tj" target="_blank" rel="noopener" data-ev="linkedin"><span class="ic"><svg><use href="#i-in"/></svg></span><span><small>LINKEDIN</small><b>in/popy-akter-tj</b></span></a>
-          <a class="lk" href="Portfolio/cv.html" target="_blank" rel="noopener" data-ev="cv"><span class="ic"><svg><use href="#i-doc"/></svg></span><span><small>RESUME</small><b>View my CV</b></span></a>
-          <a class="lk" href="https://github.com/popyakterseo" target="_blank" rel="noopener" data-ev="github"><span class="ic"><svg><use href="#i-gh"/></svg></span><span><small>GITHUB</small><b>popyakterseo</b></span></a>
+          <a class="lk" href="tel:+8801924798350" data-ev="phone"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>PHONE / WHATSAPP</small><b>+880 1924 798 350</b></span></a>
+          <a class="lk" href="https://www.linkedin.com/in/popy-akter-tj/" target="_blank" rel="noopener" data-ev="linkedin"><span class="ic"><svg><use href="#i-in"/></svg></span><span><small>LINKEDIN</small><b>in/popy-akter-tj</b></span></a>
+          <a class="lk" href="/Portfolio/cv.html" target="_blank" rel="noopener" data-ev="cv"><span class="ic"><svg><use href="#i-doc"/></svg></span><span><small>RESUME</small><b>View my CV</b></span></a>
         </div>
       </div>
       <form class="hire card glow in-el d2" id="hire" novalidate>
@@ -807,6 +1091,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
 </section>
 </main>
 
+
 <script>
 (function(){
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -816,7 +1101,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   function $(id){ return document.getElementById(id); }
 
   /* boot */
-  var msgs = ["POPY.AI // BOOTING PORTFOLIO", "LOADING 70+ WEBSITES ... OK", "CALIBRATING SEO CORE ... OK"], bi = 0;
+  var msgs = ["POPY.AI // BOOTING PORTFOLIO", "LOADING 50+ CLIENT SITES ... OK", "CALIBRATING SEO CORE ... OK"], bi = 0;
   var bt = setInterval(function(){ bi++; if (bi < msgs.length) $("bootTxt").textContent = msgs[bi]; }, 300);
   setTimeout(function(){ clearInterval(bt); $("boot").classList.add("gone"); startTyping(); if (!fp) activate("p1", true); }, reduce ? 0 : 950);
 
@@ -828,7 +1113,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   function net(t){
     if (!netOn) return;
     requestAnimationFrame(net);
-    if (t - lastNet < 33 || (typeof lastNav !== 'undefined' && Date.now() - lastNav < 1100)) return;
+    if (t - lastNet < 33 || (typeof lastNav !== 'undefined' && Date.now() - lastNav < 1100) || (typeof dragging !== 'undefined' && dragging)) return;
     lastNet = t;
     cx.clearRect(0,0,W,H);
     for (var i = 0; i < pts.length; i++){ var p = pts[i]; p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
@@ -859,7 +1144,7 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
 
   /* typing */
   function startTyping(){
-    var lines = ["> optimizing pages for Google AI Overviews ... done", "> 76 negative keywords added ... done", "> clicks up 121% in 3 months ... done", "> next: your website"], li = 0, ci = 0, el = $("typed");
+    var lines = ["> top-3 rankings up 173% in 12 months ... done", "> 618 leads verified, spam removed ... done", "> brand cited by AI answer engines ... done", "> next: your growth"], li = 0, ci = 0, el = $("typed");
     if (reduce){ el.textContent = lines[2]; return; }
     (function tick(){ var ln = lines[li];
       if (ci <= ln.length){ el.textContent = ln.slice(0, ci++); setTimeout(tick, 30); }
@@ -891,13 +1176,13 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
     var el = $(id); if (!el) return;
     el.classList.add("active");
     setTimeout(function(){ el.querySelectorAll("[data-scramble]").forEach(scramble); el.querySelectorAll("[data-count]").forEach(count); }, fp ? 450 : 150);
-    if (id === "p5") startAuto(); else stopAuto();
+    if (id === "p7") startAuto(); else stopAuto();
     if (id === current && !force) return;
     current = id;
     var n = +id.slice(1);
     pager.forEach(function(a){ a.classList.toggle("on", a.dataset.p === id); });
     navl.forEach(function(a){ a.classList.toggle("on", a.getAttribute("href") === "#" + id); });
-    $("pcount").innerHTML = "<b>" + String(n).padStart(2,"0") + "</b> / 07";
+    $("pcount").innerHTML = "<b>" + String(n).padStart(2,"0") + "</b> / 10";
     $("fpbar").style.width = (n / pages.length * 100) + "%";
     if (mobile() && !reduce){ ptr.classList.remove("go"); void ptr.offsetWidth; ptr.classList.add("go"); }
     dl({event:"section_view", section:id});
@@ -906,16 +1191,18 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   /* desktop full-page engine */
   var root = document.documentElement, mainEl = document.querySelector("main");
   var fp = false, idx = 0, lastNav = 0, lastWheel = 0, DUR = 1050;
-  function fits(){ return pages.every(function(p){ var cs = getComputedStyle(p), av = p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom); return p.querySelector(".wrap").scrollHeight <= av + 4; }); }
-  function wantFp(){ return !reduce && matchMedia("(min-width:761px) and (min-height:560px)").matches; }
-  function place(anim){ if (!anim) mainEl.style.transition = "none"; mainEl.style.transform = "translate3d(0," + (-idx * innerHeight) + "px,0)"; if (!anim){ void mainEl.offsetHeight; mainEl.style.transition = ""; } }
+  function fits(){ root.classList.add("measuring"); var ok = fitsRaw(); root.classList.remove("measuring"); return ok; }
+  function fitsRaw(){ return pages.every(function(p){ var cs = getComputedStyle(p), pb = parseFloat(cs.paddingBottom), av = p.clientHeight - parseFloat(cs.paddingTop) - pb; return p.querySelector(".wrap").scrollHeight <= av + Math.max(4, pb - 8); }); }
+  function wantFp(){ return !reduce && matchMedia("(min-height:480px)").matches; }
+  function setPH(){ root.style.setProperty("--ph", innerHeight + "px"); }
+  function place(anim){ mainEl.style.transition = anim ? "" : "none"; mainEl.style.transform = "translate3d(0," + (-idx * innerHeight) + "px,0)"; if (!anim){ void mainEl.offsetHeight; mainEl.style.transition = ""; } }
   function go(i){
-    i = Math.max(0, Math.min(pages.length - 1, i)); if (i === idx) return;
+    i = Math.max(0, Math.min(pages.length - 1, i)); if (i === idx){ place(true); return; }
     idx = i; lastNav = Date.now(); place(true); activate(pages[i].id);
     try { history.replaceState(null, "", "#" + pages[i].id); } catch(e){}
   }
   function enableFp(){
-    root.classList.add("fp");
+    setPH(); root.classList.add("fp");
     if (!fits()){ root.classList.remove("fp"); return; }
     fp = true;
     var h = location.hash.slice(1), s = pages.findIndex(function(p){ return p.id === h; });
@@ -923,11 +1210,11 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
     if ($("boot").classList.contains("gone") || reduce) activate(pages[idx].id, true);
     else setTimeout(function(){ activate(pages[idx].id, true); }, 950);
   }
-  function disableFp(){ fp = false; root.classList.remove("fp"); mainEl.style.transform = ""; }
+  function disableFp(){ fp = false; root.classList.remove("fp"); root.style.removeProperty("--ph"); mainEl.style.transform = ""; }
 
   window.addEventListener("wheel", function(e){
     if (!fp) return;
-    if (e.target.closest && e.target.closest(".stabs,.svcs")) { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return; }
+    if (e.target.closest && e.target.closest(".stabs,.ctabs,.sectors,.docs")) { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return; }
     e.preventDefault();
     var now = Date.now();
     if (now - lastNav < DUR + 100){ lastWheel = now; return; }
@@ -947,32 +1234,63 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
     else if (k === "Home"){ e.preventDefault(); go(0); }
     else if (k === "End"){ e.preventDefault(); go(pages.length - 1); }
   });
-  var ty = null;
-  window.addEventListener("touchstart", function(e){ if (fp) ty = e.touches[0].clientY; }, {passive:true});
-  window.addEventListener("touchend", function(e){ if (!fp || ty === null) return; var d = ty - e.changedTouches[0].clientY; ty = null; if (Math.abs(d) > 50 && Date.now() - lastNav > DUR) go(idx + (d > 0 ? 1 : -1)); }, {passive:true});
+  /* touch: the page follows the finger, then glides to the next page */
+  var tx0 = 0, ty0 = 0, tt0 = 0, dragY = 0, dragging = false, axis = null, raf = 0;
+  function applyDrag(){ raf = 0; var edge = (idx === 0 && dragY > 0) || (idx === pages.length - 1 && dragY < 0); mainEl.style.transform = "translate3d(0," + (-idx * innerHeight + dragY * (edge ? 0.25 : 0.9)) + "px,0)"; }
+  window.addEventListener("touchstart", function(e){
+    if (!fp || e.touches.length > 1) return;
+    var tg = e.target.tagName; if (tg === "INPUT" || tg === "TEXTAREA") return;
+    tx0 = e.touches[0].clientX; ty0 = e.touches[0].clientY; tt0 = Date.now(); dragY = 0; axis = null; dragging = true;
+  }, {passive:true});
+  window.addEventListener("touchmove", function(e){
+    if (!fp || !dragging) return;
+    var dx = e.touches[0].clientX - tx0, dy = e.touches[0].clientY - ty0;
+    if (!axis){ if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return; axis = Math.abs(dy) > Math.abs(dx) ? "y" : "x"; if (axis === "y") mainEl.style.transition = "none"; }
+    if (axis !== "y") return;
+    if (e.cancelable) e.preventDefault();
+    dragY = dy; if (!raf) raf = requestAnimationFrame(applyDrag);
+  }, {passive:false});
+  window.addEventListener("touchend", function(){
+    if (!fp || !dragging) return; dragging = false;
+    if (axis !== "y") return;
+    if (raf){ cancelAnimationFrame(raf); raf = 0; }
+    mainEl.style.transition = "";
+    var v = Math.abs(dragY) / Math.max(1, Date.now() - tt0);
+    if (Math.abs(dragY) > innerHeight * 0.14 || (v > 0.35 && Math.abs(dragY) > 30)) go(idx + (dragY < 0 ? 1 : -1));
+    else place(true);
+  }, {passive:true});
+  window.addEventListener("touchcancel", function(){ if (fp && dragging){ dragging = false; mainEl.style.transition = ""; place(true); } }, {passive:true});
   document.querySelectorAll('a[href^="#p"]').forEach(function(a){
     a.addEventListener("click", function(e){ if (!fp) return; var i = pages.findIndex(function(p){ return "#" + p.id === a.getAttribute("href"); }); if (i > -1){ e.preventDefault(); go(i); } });
   });
   document.addEventListener("focusin", function(e){ if (!fp) return; var pg = e.target.closest && e.target.closest(".page"), i = pages.indexOf(pg); if (i > -1 && i !== idx){ pages.forEach(function(p){ p.scrollTop = 0; }); go(i); } });
-  var rz; window.addEventListener("resize", function(){ clearTimeout(rz); rz = setTimeout(function(){ if (!reduce) sizeNet(); if (wantFp()){ if (!fp) enableFp(); else if (!fits()) disableFp(); else place(false); } else if (fp) disableFp(); }, 150); });
+  var rz, lastW = innerWidth; window.addEventListener("resize", function(){ clearTimeout(rz); rz = setTimeout(function(){
+    var ae = document.activeElement, typing = ae && (ae.tagName === "INPUT" || ae.tagName === "TEXTAREA");
+    if (typing && innerWidth === lastW) return;
+    lastW = innerWidth; if (!reduce) sizeNet();
+    if (wantFp()){ if (!fp) enableFp(); else { setPH(); if (!fits()) disableFp(); else place(false); } } else if (fp) disableFp();
+  }, 150); });
   var io = new IntersectionObserver(function(es){ if (fp) return; es.forEach(function(e){ if (e.isIntersecting && e.intersectionRatio > .45) activate(e.target.id); }); }, {threshold:[0,.46,.7]});
   pages.forEach(function(p){ io.observe(p); });
 
-  /* services swipe dots */
-  var svcs = $("svcs"), sd = document.querySelectorAll("#svcDots i");
-  svcs.addEventListener("scroll", function(){ var c = svcs.scrollLeft + svcs.clientWidth/2, best = 0, bd = 1e9; [].forEach.call(svcs.children, function(k,i){ var m = k.offsetLeft + k.offsetWidth/2, d = Math.abs(m - c); if (d < bd){ bd = d; best = i; } }); sd.forEach(function(d,i){ d.classList.toggle("on", i === best); }); }, {passive:true});
-
   /* skills tabs */
   var S = [
-    {t:"Google Ads (PPC)", s:"10 SKILLS // SEARCH CAMPAIGNS", i:["Account audits and 30/90 day performance analysis","CTR, CPC, conversion rate and cost per lead analysis","Negative keywords with phrase and exact match","Conversion tracking, primary vs secondary goals","Offline conversion and qualified lead tracking","Responsive search ad copy within policy","Sitelink and callout assets","Geo-targeting and budget by service and location","Maximize Conversions bidding and structure","Keyword research, A/B tests and monitoring"]},
-    {t:"Technical SEO", s:"7 SKILLS // CRAWL TO SCHEMA", i:["Crawling, indexing and Core Web Vitals audits","Robots directives and Yoast SEO settings","Keeping paid pages out of organic results","Schema markup: LocalBusiness, FAQ, Person","XML sitemaps and URL structure planning","Keyword cannibalization audits","Image SEO"]},
-    {t:"SEO Strategy & Content", s:"6 SKILLS // RANK AND GET CITED", i:["Search Console and Semrush analysis","Local SEO: GBP, citations and location pages","Optimizing content for Google AI Overviews","Content calendars and blog briefs","Competitor and content gap analysis","llms.txt creation"]},
-    {t:"Landing Pages & CRO", s:"7 SKILLS // VISITS TO LEADS", i:["Landing pages in WordPress and Elementor","Responsive, mobile-first HTML and CSS","Lead qualification form design","Smart form logic, like auto-selected services","Form QA and conversion testing","Click-to-call and CTA optimization","GTM events that survive rebuilds"]},
-    {t:"Lead Management & Reporting", s:"5 SKILLS // NUMBERS THAT MATTER", i:["Lead scoring systems","Cost per qualified lead measurement","Lead trackers from website form submissions","Monthly performance reports","Client-ready summaries and recommendations"]},
-    {t:"Client & Project Management", s:"4 SKILLS // CLEAR COMMUNICATION", i:["Direct communication with owners in Canada and the UK","Turning business goals into SEO and ads strategy","Working with developers through change requests","AI-assisted workflows for builds and ads"]}
+    {t:"Technical SEO", s:"A.01 // CRAWL TO SCHEMA", i:["Full audits across crawl, index and site health","Dynamic PHP schema implementation","Structured data: LocalBusiness, Service, Organization, FAQ","Crawlability and indexation diagnostics","Core Web Vitals and page speed","Canonicals, redirect mapping and duplicates","XML sitemap and robots architecture","Keyword cannibalisation resolution"]},
+    {t:"GEO + AEO + AI Search", s:"A.02 // GET CITED BY AI", i:["Content structured for AI extraction and citation","Brand visibility tracking in ChatGPT, Perplexity, Gemini","AI Overview and featured snippet targeting","Entity optimisation and semantic clusters","Citation-ready summaries, tables and FAQ blocks","E-E-A-T signals for LLM trust","AI crawler access and robots directives","Prompt research for commercial intent"]},
+    {t:"SEO Strategy & Research", s:"A.03 // DEMAND TO PLAN", i:["Keyword research and demand analysis","Competitor benchmarking and SERP analysis","Content gap and opportunity mapping","Intent classification and keyword-to-page mapping","Commercial keyword prioritisation","Topical authority and content clusters","Difficulty and ranking opportunity assessment","SEO forecasting and growth planning"]},
+    {t:"On-Page SEO & Content", s:"A.04 // PAGES THAT RANK", i:["Titles, meta descriptions and headings","Content quality and intent auditing","Internal linking and link equity","Content refresh and declining-page recovery","Image SEO and alt text","SEO briefs and editorial planning","Duplicate and cannibalisation prevention","QA before publication"]},
+    {t:"Off-Page & Authority", s:"A.05 // LINKS THAT COUNT", i:["Multi-month backlink strategy and roadmaps","Backlink audits: domains, DR and toxicity","Leading and reviewing an off-page team","Local citations and NAP consistency","Editorial guest post outreach planning","Geo-targeted link acquisition","Disavow files and link monitoring"]},
+    {t:"Local SEO & Maps", s:"A.06 // MAP-PACK VISIBILITY", i:["Google Business Profile optimisation at scale","Multi-location and multi-city strategy","Local schema and image geo-tagging","City pages without duplication risk","Reviews and reputation signals","Map-pack tracking by radius"]},
+    {t:"Google Ads & Paid Search", s:"A.07 // PAID TO CLIENT GOALS", i:["Campaign setup to client requirements","Account reviews: structure, bidding, budgets, assets","Search terms and negative keywords","Auditing CTR, CPC, CPA and conversion rate","Conversion tracking checks before optimising","Cost-per-conversion and budget advice","Ad copy, assets and landing page alignment","Paid and organic keyword integration"]},
+    {t:"Analytics & Lead Quality", s:"A.08 // VERIFIED NUMBERS", i:["GA4 analysis and event validation","Search Console data analysis","Microsoft Clarity heatmaps and behaviour","End-to-end lead tracking checks","Real leads vs spam and duplicates","Traffic and keyword segmentation","KPI dashboards and monthly reports","CTR and engagement analysis"]},
+    {t:"Conversion & Growth", s:"A.09 // TRAFFIC TO ENQUIRIES", i:["Landing page SEO and conversion alignment","Lead generation funnel analysis","User journey and conversion-path audits","Form and lead capture testing","Traffic-to-enquiry analysis","SEO and paid search alignment"]},
+    {t:"Website Build & CMS", s:"A.10 // BUILT TO RANK", i:["Hand-written HTML and CSS pages","AI-accelerated builds from demo to launch","WordPress and WooCommerce administration","Elementor and Gutenberg production","Content migration and URL mapping","Pre-launch SEO checks","Image compression and media optimisation","Custom WordPress plugin development"]},
+    {t:"AI-Powered SEO & Automation", s:"A.11 // AI WITH JUDGEMENT", i:["AI-assisted research and competitive intel","AI content with human editorial review","LLM visibility and prompt-based query research","AI-assisted audits and prioritisation","AI-assisted schema generation and validation","Workflow automation for repetitive SEO","AI design tools: Claude, Google Stitch, Pomelli"]},
+    {t:"Project Management & Team Ops", s:"A.12 // DELIVERY", i:["Team leadership and task delegation","SEO prioritisation and resourcing","Developer handoff documentation","Launch coordination and quality control","Client onboarding and account management","Process and workflow improvement"]},
+    {t:"Client & Stakeholder Management", s:"A.13 // TRUSTED BY OWNERS", i:["Direct ownership of a live client portfolio","Monthly reports to owners and directors","Technical findings into business decisions","Approval cycles from draft to publication","Coordinating developers, writers and off-page teams","Proactive growth and expansion proposals"]}
   ];
   var stabs = $("stabs");
-  stabs.innerHTML = S.map(function(x,i){ return '<button class="stab' + (i ? '' : ' on') + '" role="tab" data-i="' + i + '"><span class="n">0' + (i+1) + '</span><span>' + x.t + '<small>' + x.i.length + ' skills</small></span></button>'; }).join("");
+  stabs.innerHTML = S.map(function(x,i){ return '<button class="stab' + (i ? '' : ' on') + '" role="tab" data-i="' + i + '"><span class="n">' + String(i+1).padStart(2,"0") + '</span><span>' + x.t + '<small>' + x.i.length + ' skills</small></span></button>'; }).join("");
   function showS(i){
     var x = S[i];
     stabs.querySelectorAll(".stab").forEach(function(b){ b.classList.toggle("on", +b.dataset.i === i); });
@@ -983,6 +1301,48 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   showS(0);
   var tools = $("tools"); if (!reduce) tools.innerHTML += tools.innerHTML;
 
+
+  /* case studies */
+  var CS = [
+    {t:"Tripling top-3 rankings", c:"Willowgreen Dental // Saskatoon", ch:"3,000+ ranking keywords, but only 49 in the top three. Lots of visibility on terms nobody books from.", ap:"Technical fixes first, schema on every service page, content mapped to procedure intent, map-pack tracking, steady link building and a tight Ads campaign.", m:[["49 &rarr; 134","Top-3 positions, +173%"],["1.8K &rarr; 4.5K","Organic traffic, +150%"],["19.5 &rarr; 11","Average position"],["$39.34","Ads cost per conversion"]], link:"/Portfolio/willowgreen-dental-seo-case-study.html"},
+    {t:"From lead volume to lead truth", c:"Everflow Exteriors // Regina", ch:"Raw form fills were reported as leads, mixing spam, duplicates and job applications with real estimate requests.", ap:"Audited every submission, classified each one, tested tracking end to end and moved reporting to verified leads only.", m:[["618","Verified leads in 13 months"],["103","Record single month"],["+74%","Year over year, June"],["94","Applications tracked separately"]]},
+    {t:"An audit the client acted on", c:"Corbin & Co // Langley real estate", ch:"A 273-page site rebuilt with AI coding agents, and an owner questioning what SEO could still add.", ap:"Four findings with business impact: a stale cached homepage, unverified lead tracking, a fragile contact form and 46 duplicate city pages.", m:[["273","Pages audited"],["4","Critical findings"],["46","Duplicate city pages"],["100%","Findings actioned"]]},
+    {t:"Building for citation, not just ranking", c:"GEO & AI search", ch:"More buying questions are answered inside AI tools, where classic rank tracking can't see the loss.", ap:"Direct answers, entity-rich passages, tables and FAQs that AI can quote, clean schema and AI-crawler access, then monitoring real buyer prompts.", m:[["4","Answer engines monitored"],["56","AI-attributed queries, one client"],["26","SERP features held"],["GEO","ChatGPT, Perplexity, Gemini"]]},
+    {t:"Dynamic PHP schema at scale", c:"50-site portfolio", ch:"Schema was missing or inconsistent across a large portfolio, and plugin markup was generic or invalid.", ap:"Template-level PHP schema in WordPress that pulls business data automatically, validated and monitored in Search Console.", m:[["50+","Sites covered"],["1","Central implementation"],["3","Schema types: Local, Service, Org"],["0","Per-page upkeep"]]},
+    {t:"Full site rebuilds, demo to launch", c:"HVAC, home building, heating", ch:"Dated sites that ranked poorly and lost visitors, with owners who had strong opinions and little patience.", ap:"Staged demo, one structured feedback round, then launch, with schema and internal links built in from day one.", m:[["5","Priority pages in one cycle"],["2nd","City requested by client"],["100%","Owner sign-off on record"],["Day 1","Schema built in"]]},
+    {t:"Psychology clinic on page one", c:"Strides Therapies // Saskatoon", ch:"Core service pages were stuck on page three or lower for the searches that bring in new clients.", ap:"Service page rebuilds, intent-matched content and technical fixes focused on the five pages that matter most.", m:[["+121%","Google clicks"],["27.7 &rarr; 9.3","Average position"],["5","Pages to page one"],["3 mo","Timeframe"]], link:"https://github.com/popyakterseo/case-studies"},
+    {t:"Custom tools & automation", c:"Internal tooling", ch:"Image conversion, geo-tagging, on-page checks and lead alerts were eating hours meant for strategy.", ap:"Built a WebP converter, a geo-tagging tool, an SEO analyser and a reusable WordPress lead-notification plugin.", m:[["4","Tools built"],["5","Form builders supported"],["3-step","Plugin setup wizard"],["0","Hard-coded credentials"]]}
+  ];
+  var ctabs = $("ctabs"), cbody = $("cbody");
+  ctabs.innerHTML = CS.map(function(x,i){ return '<button class="ctab' + (i ? '' : ' on') + '" role="tab" data-i="' + i + '"><span class="n">CS/0' + (i+1) + '</span><span><b>' + x.t + '</b><small>' + x.c + '</small></span></button>'; }).join("");
+  function showC(i, anim){
+    var x = CS[i];
+    ctabs.querySelectorAll(".ctab").forEach(function(b){ b.classList.toggle("on", +b.dataset.i === i); });
+    var render = function(){
+      cbody.innerHTML = '<div class="cl">CS / 0' + (i+1) + ' &middot; ' + x.c + '</div><h3>' + x.t + '</h3><div class="cgrid"><div><small>Challenge</small><p>' + x.ch + '</p></div><div><small>Approach</small><p>' + x.ap + '</p></div></div><div class="cmet">' + x.m.map(function(m){ return '<div><b class="iri">' + m[0] + '</b><small>' + m[1] + '</small></div>'; }).join("") + '</div>' + (x.link ? '<a class="cmore" href="' + x.link + '" target="_blank" rel="noopener">Read the full case study <svg><use href="#i-arrow"/></svg></a>' : '');
+      cbody.classList.remove("swap");
+    };
+    if (anim && !reduce){ cbody.classList.add("swap"); setTimeout(render, 200); } else render();
+  }
+  ctabs.addEventListener("click", function(e){ var b = e.target.closest(".ctab"); if (!b) return; showC(+b.dataset.i, true); b.scrollIntoView({block:"nearest", inline:"center", behavior:"smooth"}); dl({event:"case_view", case:CS[+b.dataset.i].t}); });
+  showC(0);
+
+  /* google ads checklist */
+  var C8 = [["Goals & KPI alignment","Agree what a conversion is worth, then set CPA targets from it."],["Conversion tracking","Every action fires once, for real enquiries only, before optimising."],["Account structure","Campaigns and ad groups by service and intent."],["Search terms & negatives","Review real queries, cut waste, build negative lists."],["Bidding & budget","Match bid strategy to data volume, pace spend to winners."],["Ads & assets","Relevant copy, sitelinks, call and location assets."],["Landing pages","Message match, speed and a short path to the form."],["Reporting","CTR, CPC, CPA and cost per verified lead, in plain terms."]];
+  $("c8").innerHTML = C8.map(function(c,i){ return '<li style="transition-delay:' + (0.5 + i*0.08) + 's"><i>' + (i+1) + '</i><div><b>' + c[0] + '</b><span>' + c[1] + '</span></div></li>'; }).join("");
+
+  /* clients */
+  var CL = [
+    ["Dental & Healthcare", [["Willowgreen Dental","https://willowgreendental.com/"],["Downtown Dental Centre","https://downtowndentalcentre.com/"],["Forest Manor Dental","https://www.forestmanordental.com/"],["Strides Therapies","https://www.stridestherapies.ca/"]]],
+    ["Home Services & Trades", [["Everflow Eaves & Exteriors","https://everflow.ca/"],["Smith Brothers Heat & Air","https://smithbrothersheatandair.com/"],["Accolade Heating & Air","https://accoladeheating.com/"],["Robson Home Builders","https://robsonhomebuilders.com/"],["West Wholesale","https://westwholesale.ca/"]]],
+    ["Real Estate, Finance & More", [["Corbin & Co","https://callcorbin.ca/"],["The Valley Life","https://thevalleylife.ca/"],["Trucks Financing","https://trucksfinancing.ca/"],["Pink Lime VC","https://pinklimevc.com/"]]],
+    ["eCommerce, Travel & Auto", [["NMN Supplement Canada","https://nmnsupplementcanada.ca/"],["Pokeys","https://pokeys.com/"],["Alberta Ambassador","https://albertaambassador.com/"],["Cerna Collision","https://www.cernacollision.ca/"]]]
+  ];
+  var ext = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+  $("sectors").innerHTML = CL.map(function(s,i){ return '<div class="sector card in-el d' + (i+1) + '"><h3>' + s[0] + '<span>' + s[1].length + ' SITES</span></h3><ul>' + s[1].map(function(c){ return '<li><a href="' + c[1] + '" target="_blank" rel="noopener" data-ev="client">' + c[0].replace(/&/g,"&amp;") + ext + '</a></li>'; }).join("") + '</ul></div>'; }).join("");
+  var names = []; CL.forEach(function(s){ s[1].forEach(function(c){ names.push(c[0]); }); });
+  var cm = $("clMarq"); cm.innerHTML = names.map(function(n){ return "<span>" + n.replace(/&/g,"&amp;") + "</span>"; }).join(""); if (!reduce) cm.innerHTML += cm.innerHTML;
+
   /* work showcase */
   var W5 = [
     {n:"Northridge Roofing", c:"Tech drone-scan design", img:"northridge", url:"https://ai-website-builds.vercel.app/northridge-roofing/", code:"https://github.com/popyakterseo/ai-website-builds/tree/main/northridge-roofing", d:"Drone-scan animation, interactive inspection report, live cost estimator and full-page scrolling on desktop and mobile."},
@@ -992,8 +1352,8 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   ];
   var screen = $("screen"), phone = $("phone"), wl = $("wlist"), wi = 0, auto = null, userPicked = false;
   W5.forEach(function(w,i){
-    var a = new Image(); a.src = "img/" + w.img + ".webp"; a.alt = w.n + " website on desktop"; a.loading = "lazy"; a.width = 960; a.height = 600; if (i) a.className = "off"; screen.appendChild(a);
-    var b = new Image(); b.src = "img/" + w.img + "-m.webp"; b.alt = w.n + " website on mobile"; b.loading = "lazy"; b.width = 300; b.height = 650; if (i) b.className = "off"; phone.appendChild(b);
+    var a = new Image(); a.src = "/img/" + w.img + ".webp"; a.alt = w.n + " website on desktop"; a.loading = "lazy"; a.width = 960; a.height = 600; if (i) a.className = "off"; screen.appendChild(a);
+    var b = new Image(); b.src = "/img/" + w.img + "-m.webp"; b.alt = w.n + " website on mobile"; b.loading = "lazy"; b.width = 300; b.height = 650; if (i) b.className = "off"; phone.appendChild(b);
   });
   wl.innerHTML = W5.map(function(w,i){ return '<button class="witem' + (i ? '' : ' on') + '" data-i="' + i + '"><span class="num">0' + (i+1) + '</span><span><b>' + w.n + '</b><small>' + w.c + '</small></span><span class="prog"></span></button>'; }).join("");
   function showW(i){
@@ -1031,7 +1391,10 @@ footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display
   document.querySelectorAll("[data-ev]").forEach(function(a){ a.addEventListener("click", function(){ dl({event:"contact_click", channel:a.dataset.ev}); }); });
 
   if (wantFp()) enableFp();
-  if (!fp) $("hintTxt").textContent = "SWIPE UP";
+  function recheck(){ if (!fp && wantFp()) enableFp(); else if (fp && !fits()) disableFp(); if (fp && matchMedia("(pointer:coarse)").matches) $("hintTxt").textContent = "SWIPE UP"; }
+  try { document.fonts.ready.then(recheck); } catch(x){}
+  window.addEventListener("load", recheck);
+  if (!fp || matchMedia("(pointer:coarse)").matches) $("hintTxt").textContent = "SWIPE UP";
   window.__fitReport = function(){ root.classList.add("fp"); var r = pages.map(function(p){ var cs = getComputedStyle(p); return p.id + ":" + p.querySelector(".wrap").scrollHeight + "/" + Math.round(p.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)); }).join(" "); if (!fp) root.classList.remove("fp"); return r; };
 })();
 </script>
